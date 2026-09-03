@@ -1,6 +1,9 @@
 Main
 - [[Home]]
 
+Design Documents
+- [[Milestone 1 Design Document]]
+
 Players
 - [[Glossary]]
 - [[Ideas]]
