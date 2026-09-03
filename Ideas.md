@@ -20,7 +20,7 @@ The story would be about a Dark Nolok stealing Nolok's "Glaring Gems" for an evi
 
 This may become a new game instead of being a bonus part of this fangame.
 
-# World 3 + 4 ideas
+# New World Ideas (World 3+)
 None of these worlds are guaranteed to get into the game, but at least two of them will.
 - Water
 - Beach
