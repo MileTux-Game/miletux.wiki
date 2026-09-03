@@ -1,5 +1,8 @@
 Home
 - [[Home]]
 
-Testing
+Players
+- [[Glossary]]
+
+Developers / Modders
 - [[Debug Mode]]
