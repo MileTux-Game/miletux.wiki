@@ -4,6 +4,7 @@ Main
 Players
 - [[Glossary]]
 - [[Ideas]]
+- [[Rejected Ideas]]
 
 Developers
 - [[TODO]]
