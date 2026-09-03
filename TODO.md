@@ -14,6 +14,7 @@ This is a list of things that need to be done.
 - Add Waterfall tiles
 - Add Goal tiles
 - Add Igloo tiles
+- Add tree tiles
 #### Creatures and Objects
 - Remove weird arm? in Tux walk animation
 - Improve Fire Tux graphics
@@ -34,7 +35,8 @@ This is a list of things that need to be done.
 - Add Smartball
 - Add Jumping Fish
 - Add smoothing to Flying Snowball's flying
-### Objects
+- Add Yeti
+### Other Objects
 - Add Goal
 - Add Bonus Block
 - Add Brick Block
@@ -150,10 +152,89 @@ The Bonus Island 1 Sectors / Islands have been renamed to Isles
 - Add Cloud Particles
 - Add Debug Mode
 - Add Outro
+- Add Bonus Island 1 Outro
+- Add Bonus Island 2 Outro
 - Add Timer
 - Add Autoscroll
 - Add Level-specific Gravity
+- Add level start screen
+- Add transitions (fade)
+- Add level name
+- Add level author
+- Add level license
+- Add level note
 
 ## Code-Only and Bugs
 - Redo enemy stomping (this will be fun... not)
 - Redo Bouncing Snowball and Flying Snowball code things (If Tux is going down but stomp hasn't detected Bouncing Snowball / Flying Snowball, Tux is unharmed. This is a bug!!!)
+
+# v0.1.7
+## Graphics
+### Levels
+#### Backgrounds
+- Add SuperTux Milestone 2's background layer images
+- Add SuperTux Milestone 2 bottom and top background images
+- Add SuperTux Milestone 2 semi-arctic.jpg background image
+- Add SuperTux Milestone 2 snowcastle.png background image
+- Add SuperTux Milestone 2 bluemountain background images
+- Add SuperTux Milestone 2 arcticskies background images
+- Replace already-existing cave background with SuperTux Milestone 2 cave2.jpg image
+- Add SuperTux Milestone 2 nightsky background images (except nightsky.png)
+#### Tiles
+- Add SuperTux Milestone 2 snow cave tileset
+- Add slopes
+
+## Objects
+### Badguys
+- Add 0.3.3+ Mr Bomb, rename Milestone 1 Mr Bomb to "Old Bomb"
+- Add 0.4+ explosion images
+- Add 0.3.3+ Snow Jumpy images, rename Milestone 1 Jumpy to "Metal Jumpy"
+- Add Snowman
+- Add Ice Crusher
+
+### Other Objects
+- Add magic block
+- Add lantern
+- Add level scripting areas
+
+## Levels
+- Edit levels to use new things and be better
+
+### World 1
+- Picnic With Penny (intro level, from SuperTux Milestone 2)
+
+### Vaesea Island (New Bonus world containing some of my levels) 
+- Another Sky Maze
+- Testing Test (Test Level, but it's an actual level!)
+- Peppers (Based on PepperTux's Welcome To PepperTux)
+- Peppers 2 (Based on PepperTux-Haxe's old Welcome To PepperTux)
+- Redmond Test (Test Level of RedmondTux, but it's an actual level!)
+- Godont (Cutscene test level of GodotTux, but it's an actual level!)
+- Welcome To Bakey Island (One of my old levels, downgraded)
+- The Different Tux (Welcome To Snowy Island from another one of my projects, DifferentTux)
+- Bakey Road (One of my old levels)
+- Ice Climbing (One of my old levels, downgraded but also remade)
+- Familiar Path (One of my old levels)
+- Broken Bridge (One of my old levels)
+- Semi-Arctic (One of my old levels)
+- Ice Crusher Mayhem (One of my old levels, downgraded)
+
+## Music
+### Existing
+- Use Milestone 2 music
+### New
+- Music remixes for level editor (Might just use effects instead, similar to SuperTux Classic) (Will add an option to disable music being played in the level editor)
+
+## Options
+- Add ability to edit keybinds
+
+## Misc
+- Add Level Editor
+- Add Add-On support
+- Add Mod support
+- Use lighting stuff to make levels look nicer
+- Use 800x608 window size (not 1280x800 because I want to keep compatibility with my old laptop while keeping things simple)
+- Add level init scripts (will be useful for cutscenes)
+- Add vertical level height support
+- Add buttjump ability
+- Add backflip ability
