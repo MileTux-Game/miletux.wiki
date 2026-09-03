@@ -3,6 +3,7 @@ Main
 
 Players
 - [[Glossary]]
+- [[Ideas]]
 
 Developers
 - [[TODO]]
