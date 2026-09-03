@@ -6,6 +6,6 @@ Players
 
 Developers
 - [[TODO]]
-  - [[TODO#v0.1.6]]
-  - [[TODO#v0.1.7]]
+  - [[TODO#v016]]
+  - [[TODO#v017]]
 - [[Debug Mode]]
