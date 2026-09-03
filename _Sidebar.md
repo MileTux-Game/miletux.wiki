@@ -3,6 +3,7 @@ Main
 
 Design Documents
 - [[Milestone 1 Design Document]]
+- [[Milestone 2 Design Document]]
 
 Players
 - [[Glossary]]
