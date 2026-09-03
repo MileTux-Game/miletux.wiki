@@ -1,8 +1,9 @@
-Home
+Main
 - [[Home]]
 
 Players
 - [[Glossary]]
 
-Developers / Modders
+Developers
+- [[TODO]]
 - [[Debug Mode]]
