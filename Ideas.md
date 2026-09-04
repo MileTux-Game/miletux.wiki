@@ -34,7 +34,7 @@ None of these worlds are guaranteed to get into the game, but at least two of th
 - Thunderstorm
 
 # Object Ideas
-- Fake Bonus Block
+- Throwable Crystal (can break / activate bricks, activate blocks, defeat enemies, shatters on impact with ground, brick or block)
 
 # Badguy Ideas
 - Tree Stalactite
