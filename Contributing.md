@@ -55,5 +55,5 @@ Most of these are copied from SuperTux 0.3.2's levelguidelines.txt.
 11. Don't make your level too short or too long. It should be possible to beat most levels in 50 seconds minimum, 3 minutes maximum, however, the level's length does also depend on the design.
 12. Secret Areas should be difficult to get to or hidden behind a wall. If a secret area is visible at first sight, that's fine, but make sure it's hard to get to. If it's hidden behind a wall, the player shouldn't be able to walk into the wall by accident.
 
-### Exceptions
+## Exceptions
 Levels that are not a part of an official worldmap can break the rules above.
