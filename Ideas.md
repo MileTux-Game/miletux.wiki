@@ -2,7 +2,8 @@ This is a list of ideas for MileTux.
 
 See also:
 - Implemented Ideas (Nothing here yet, no page)
-- v0.1.6 Design Document (Nothing here yet, no page)
+- [[Milestone 1 Design Document]] (Ideas that will be implemented for Milestone 1)
+- [[Milestone 2 Design Document]] (Ideas that will be implemented for Milestone 2)
 - [[Rejected Ideas]] (These ideas won't be added to the game)
 
 # New World Ideas (World 3+)
