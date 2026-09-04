@@ -20,3 +20,6 @@ The story would be about a Dark Nolok stealing Nolok's "Glaring Gems" for an evi
 
 ## Objects
 - Fake Bonus Block **(This was rejected as it will be replaced with a normal Bonus Block that throws out an enemy when activated)**
+
+## Levels
+- A specific bonus world for my (Vaesea) levels **(This was rejected as it's a very bad idea)**
