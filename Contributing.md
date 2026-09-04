@@ -1,4 +1,4 @@
-# AI restrictions (Coding)
+# AI restrictions (Code)
 No AI / Agent / LLM use please. The code is bad enough already. If you've used AI for your pull request, it will be closed. If you keep opening AI generated pull requests, it will be considered spam. Please don't generate issues with AI either.
 
 # AI restrictions (Assets)
