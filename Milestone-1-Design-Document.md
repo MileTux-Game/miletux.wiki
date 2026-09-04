@@ -39,6 +39,7 @@ Icy Island is split into a few sections.
 - Snowman
 - Icecrusher (Krush and Krosh variants)
 - Crystallo
+- Kamikaze Snowball
 
 # World 2 - Forest World
 While this world isn't featured in MileTux Milestone 1, one of it's enemies will be.
@@ -49,3 +50,5 @@ While this world isn't featured in MileTux Milestone 1, one of it's enemies will
 - Mr Bomb
 - Old Bomb
 - Metal Jumpy
+- Flame
+- Ice Flame
