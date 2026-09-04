@@ -203,22 +203,6 @@ The Bonus Island 1 Sectors / Islands have been renamed to Isles
 ### World 1
 - Picnic With Penny (intro level, from SuperTux Milestone 2)
 
-### Vaesea Island (New Bonus world containing some of my levels) 
-- Another Sky Maze
-- Testing Test (Test Level, but it's an actual level!)
-- Peppers (Based on PepperTux's Welcome To PepperTux)
-- Peppers 2 (Based on PepperTux-Haxe's old Welcome To PepperTux)
-- Redmond Test (Test Level of RedmondTux, but it's an actual level!)
-- Godont (Cutscene test level of GodotTux, but it's an actual level!)
-- Welcome To Bakey Island (One of my old levels, downgraded)
-- The Different Tux (Welcome To Snowy Island from another one of my projects, DifferentTux)
-- Bakey Road (One of my old levels)
-- Ice Climbing (One of my old levels, downgraded but also remade)
-- Familiar Path (One of my old levels)
-- Broken Bridge (One of my old levels)
-- Semi-Arctic (One of my old levels)
-- Ice Crusher Mayhem (One of my old levels, downgraded)
-
 ## Music
 ### Existing
 - Use Milestone 2 music
