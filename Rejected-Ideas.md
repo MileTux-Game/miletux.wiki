@@ -17,3 +17,6 @@ Nolok would also be able to buttjump, but not backflip. Nolok would use a health
 The story would be about a Dark Nolok stealing Nolok's "Glaring Gems" for an evil purpose (possibly taking over the world?). Nolok would need to collect the Glaring Gems in secret levels. When he collects all 10 (he'd only need 5 to unlock the final level), his health would increase to 10, he'd be faster, he'd wear glasses and be able to double jump.
 
 **This was rejected due to it being unnecessary.**
+
+## Objects
+- Fake Bonus Block **(This was rejected as it will be replaced with a normal Bonus Block that throws out an enemy when activated)**
