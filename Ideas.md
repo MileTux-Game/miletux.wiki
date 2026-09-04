@@ -28,6 +28,8 @@ None of these worlds are guaranteed to get into the game, but at least two of th
 # Actions
 - Swimming
 - Climbing
+- Sliding (Either a dash-like attack or a spindash-like attack, can break / activate blocks and kill enemies) (Sprite will most likely be a modification of Tux's standing sprite)
+- Crawling (Will need unique sprites based on the duck sprite (basically Tux crouching and walking). Basically just a slower walking)
 
 # Level Ideas
 - Underwater
