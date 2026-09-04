@@ -1,9 +1,9 @@
 # Overview
 The goal of MileTux Milestone 1 is to create a good base for future milestones by making a fanmade version of SuperTux Milestone 1. This fanmade version is planned to be quite close to SuperTux Milestone 2 while only containing Icy Island, Bonus Island 1, Bonus Island 2 and, optionally, a new bonus world that won't have the name "Bonus Island".
 
-There will be more than one version, the planned v0.1.6 can be considered a "beta" of MileTux Milestone 1.
+There will be more than one version, the planned v0.1.6 can be considered a "demo" of MileTux Milestone 1.
 
-As MileTux updates, v0.1.6 will continue to update if needed (v0.1.6b, v0.1.6c, v0.1.6d...) and the Milestone 1 version will also continue to update if needed (v0.1.7, v0.1.8, v0.1.9...) as Milestone 2 is developed.
+You can contribute levels if you want, however, they are not likely to get into the main Icy Island, but instead, the optional Bonus World.
 
 # Story
 The game starts with the same story as SuperTux, however, since there'll now be a Yeti boss, the Yeti boss will be the end of the story for Milestone 1.
