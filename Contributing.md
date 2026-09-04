@@ -1,8 +1,8 @@
 # AI restrictions (Coding)
-No AI / Agent / LLM use please. The code is bad enough already. If you've used AI for your pull reqeust, it will be closed. If you keep opening AI generated pull requests, it will be considered spam. Please don't generate issues with AI either.
+No AI / Agent / LLM use please. The code is bad enough already. If you've used AI for your pull request, it will be closed. If you keep opening AI generated pull requests, it will be considered spam. Please don't generate issues with AI either.
 
 # AI restrictions (Assets)
-No AI / Agent / LLM use please. AI art looks bad and even if it looked like normal human-made art, it's still worse than AI code. If you've used AI for your pull reqeust, it will be closed. If you keep opening AI generated pull requests, it will be considered spam.
+No AI / Agent / LLM use please. AI art looks bad and even if it looked like normal human-made art, it's still worse than AI code. If you've used AI for your pull request, it will be closed. If you keep opening AI generated pull requests, it will be considered spam.
 
 # Code
 ## If Statements
