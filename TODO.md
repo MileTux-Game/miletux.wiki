@@ -94,7 +94,6 @@ The Bonus Island 1 Sectors / Islands have been renamed to Isles
 - Area 42
 - Castle Gate
 - Bonus Island Castle
-- Yeti Again (Yeti boss, more difficult) (This level is new)
 
 #### SuperTux Team Isle
 - Semi-Frozen
@@ -143,7 +142,6 @@ The Bonus Island 1 Sectors / Islands have been renamed to Isles
 - Into The Cave
 - Cliff Jumping
 - Fan Fortress
-- Yeti Is Back (Yeti boss, even more difficult) (This level is new)
 
 ## Misc
 - Add Snow Particles
