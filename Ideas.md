@@ -46,3 +46,4 @@ None of these worlds are guaranteed to get into the game, but at least two of th
 - Larger Icecrusher
 - Largest Icecrusher
 - Volcano Cannon
+- Snake
