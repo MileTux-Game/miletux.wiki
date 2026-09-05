@@ -1,24 +1,22 @@
 # Overview
-The goal of MileTux Milestone 1 is to create a good base for future milestones by making a fanmade version of SuperTux Milestone 1. This fanmade version is planned to be quite close to SuperTux Milestone 2 while only containing Icy Island, Bonus Island 1, Bonus Island 2 and, optionally, a new bonus world that won't have the name "Bonus Island".
+The goal of MileTux Milestone 1 is to create a good base for future milestones by making a fanmade version of SuperTux Milestone 1. This fanmade version is planned to be quite close to SuperTux Milestone 2 while only containing Icy Island, Bonus Island 1 and Bonus Island 2.
 
-There will be more than one version, the planned v0.1.6 can be considered a "demo" of MileTux Milestone 1.
-
-You can contribute levels if you want, however, they are not likely to get into the main Icy Island, but instead, the optional Bonus World.
+Fanmade levels are appreciated but it's unlikely they'd get added to Icy Island.
 
 # Story
 The game starts with the same story as SuperTux, however, since there'll now be a Yeti boss, the Yeti boss will be the end of the story for Milestone 1.
 
 # Actions
-## Walking Underwater (v0.1.7)
+## Walking Underwater
 This doesn't fit into Actions but it's here anyways. Tux will be able to interact with water, however, his speed will be lower when going in and his gravity will also be lower. This will be done using a specific WaterArea object. This combines both the SuperTux Milestone 1 thing with no interaction with water and the SuperTux v0.6.3 thing with swimming.
 
-## Backflipping (v0.1.7)
+## Backflipping
 Tux will be able to backflip same as he can in SuperTux Milestone 2.
 
-## Buttjumping (v0.1.7)
+## Buttjumping
 Tux will be able to buttjump same as he can in SuperTux Milestone 2.
 
-## Climbing (v0.1.7)
+## Climbing
 Tux will be able to climb same as he can in SuperTux Milestone 2.
 
 # World 1 - Icy Island
