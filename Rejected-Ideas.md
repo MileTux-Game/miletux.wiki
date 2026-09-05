@@ -23,3 +23,4 @@ The story would be about a Dark Nolok stealing Nolok's "Glaring Gems" for an evi
 
 ## Levels
 - A specific bonus world for my (Vaesea) levels **(This was rejected as it's a very bad idea)**
+- Boss levels in Bonus Islands **(This was rejected because it would just be the Yeti. If you want actual unique boss fights in Bonus Islands, play SuperTux Classic's Bonus Island 2 and find the Grumbel boss)**
