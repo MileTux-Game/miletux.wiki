@@ -19,8 +19,6 @@ This is a list of things that need to be done.
 - Remove weird arm? in Tux walk animation
 - Improve Fire Tux graphics
 ### Worldmap
-#### Tiles
-- Add SuperTux Classic Snow Forest tiles (Since those actually look good when tiled) (Also, add credits)
 #### Creatures and Objects
 - Improve Fire Tux graphics
 
