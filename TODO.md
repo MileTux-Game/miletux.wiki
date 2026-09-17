@@ -4,8 +4,8 @@ This is a list of things that need to be done.
 ## Graphics
 ### Levels
 #### Backgrounds
-- Remake arctis.jpg background (It's too compressed)
-- Remake castle.jpg background (It's too compressed and it uses the original arctis.jpg background which has a tiling error)
+- Remake arctis.jpg background (It's too compressed) (Done)
+- Remake castle.jpg background (It's too compressed and it uses the original arctis.jpg background which has a tiling error) (Done)
 #### Tiles
 - Extend snow grass decoration tiles down a little (Just so they don't look weird)
 - Add cracked snow tiles from SuperTux Milestone 2 versions (For secret areas)
